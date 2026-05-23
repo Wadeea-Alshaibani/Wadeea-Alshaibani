@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Wadeea Alshaibani 👋
 
-<!--
-**Wadeea-Alshaibani/Wadeea-Alshaibani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Network & DevOps Engineer | Infrastructure 
 
-Here are some ideas to get you started:
+Experienced Network Engineer with expertise in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Cisco Networking
+- fortigate firewall 
+- Routing & Switching
+- Network Security
+- Enterprise Infrastructure
+- CCTV & Security Systems
+- IT Support
+
+## Certifications
+- CCNP Enterprise
+- CCNP Secirty 
+- HCIP datacom
+- Palo Alto PCNSE
+- MCSA
+
+## Current Focus
+- Network Automation
+- Python for Networking
+- DevOps Engineer
+- Cloud Networking
+
+## Projects
+- Cisco Lab Configurations
+- Network Automation Scripts
+- Firewall Configuration Templates
+- Monitoring Solutions
+
+## Connect with Me
+- LinkedIn: https://www.linkedin.com/in/wadeea-fuad-alshaibani-a89175b8 
+- Email: wadeeaalshaibani@gmail.com
